@@ -1,13 +1,13 @@
 from selenium.webdriver.common.by import By
 
-class degilocators:
+class locators:
     user_teacher_card = (By.CSS_SELECTOR, 'div [alt="educator avatar"]')
     username_field = (By.CSS_SELECTOR, "input[id='username']")
     click_continue_button = (By.CSS_SELECTOR, ".de-form__section .comet-button")
     password_field = (By.CSS_SELECTOR, 'input[id="password"]')
     submit_password_button = ((By.CSS_SELECTOR, "button[type='submit']"))
     stay_sign_popup_no = (By.CSS_SELECTOR, ".nebula-button--ghost span.nebula-button__text")
-    discovery_logo = (By.CSS_SELECTOR, "div.nebula-product-bar__inline-start a.nebula-product-bar__home img[alt='Discovery Education Logo']")
+    edtech_logo = (By.CSS_SELECTOR, "div.nebula-product-bar__inline-start a.nebula-product-bar__home img[alt='Discovery Education Logo']")
     homepage_text_displayed = (By.CSS_SELECTOR, ".personalization-module__title-wrapper p")
     open_profile = (By.CSS_SELECTOR, "button.nebula-product-bar__avatar img")
     sign_out_profile = lambda option: (By.CSS_SELECTOR, "ul.nebula-profile-panel__actions a[data-click-name='{}']".format(option))
@@ -54,3 +54,13 @@ class degilocators:
     assignment_ellipses_button = (By.CSS_SELECTOR, ".nebula-dropdown .nebula-button--pill")
     assignment_ellipses_unassign_option = (By.CSS_SELECTOR, ".nebula-dropdown__content .assignment-list__action:nth-child(4) .nebula-dropdown-item__inner")
     unassign_popup = (By.CSS_SELECTOR, ".nebula-modal__actions-container .nebula-button--fill")
+    user_student_card = (By.CSS_SELECTOR, ".avatars__role--student .comet-button--coding")
+    student_home_tab = (By.CSS_SELECTOR, '.sub-nav__bar .sub-nav__item [data-click-name="Home"]')
+    student_homepage_assignments_text_displayed = (By.CSS_SELECTOR, ".student-homepage__greeting .student-homepage__greeting--text")
+    open_student_profile = (By.CSS_SELECTOR, ".nebula-title-tooltip__container .nebula-product-bar__avatar-image")
+    sign_out_student_profile = lambda option: (By.CSS_SELECTOR, ".panel-action-item [data-click-name='{}']".format(option))
+    student_sign_out_completely = lambda option:(By.CSS_SELECTOR, '[class="logout content"] [id="logout"] .logout__button--submit'.format(option))
+    student_assignment_started_card = (By.CSS_SELECTOR, ".nebula-card__content .nebula-card__title")
+    assignment_popup_card = (By.CSS_SELECTOR, ".assignment-modal__asset-details .assignment-modal__title")
+    student_assignment_popup_open_button = (By.CSS_SELECTOR, ".nebula-modal__actions-container--sticky .assignment-modal__button--open")
+

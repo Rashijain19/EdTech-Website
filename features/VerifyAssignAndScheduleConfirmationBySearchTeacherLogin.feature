@@ -1,12 +1,12 @@
 Feature: Verify Assign and Schedule Confirmation By Search Teacher Login
   Background:
-    Given Navigate To The Discovery Education
+    Given Navigate To The Edtech
     When Clicking on the Educator Button
 
 @test
-Scenario: Login to the Discovery Education as a Educator
-    When Login to the Discovery Education with "AT_Degi_Teacher13" and "disc0verme"
-    Then Verify Educator lands on Discovery HomePage
+Scenario: Login to the Edtech as a Educator
+    When Login to the Edtech with "username" and "password"
+    Then Verify Educator lands on Edtech HomePage
 
     When Click on Search and Enter "Science Techbook"
     Then Verify the Search Results for Science Techbook
@@ -42,7 +42,7 @@ Scenario: Login to the Discovery Education as a Educator
 
     #@when(parsers.parse('Click on the "{option}" on Logout page'))
     And Click on the "Sign Out" on Logout page
-    Then Verify that the User Lands on Discovery Education Sign in Page
+    Then Verify that the User Lands on Edtech Sign in Page
 
 
 
